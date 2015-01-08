@@ -1,30 +1,37 @@
 # V1.0
 
-- AWS: Cloudwatch Metrics (TBD)
-- Base: CPU, Memory, Network, Load, Disk
-- Rails
-- Mesos
-- NodeJS
-- Redis
-- MySQL
-- Java
-- Memcached
-- Hadoop
-- Docker
-- HAProxy
-- PHP
+- ActiveMQ
+- Apache
+- Base
+- Bind
 - Cassandra
-- Jenkins
-- NGINX
+- Docker
+- ElasticSearch
+- HAProxy
+- Memcache
+- MongoDB
+- MySQL
+- Nginx
+- RabbitMQ
+- Redis
+- Riak
+- Zookeeper
+
+# V1.1
+
+- AWS (TBD)
+
+- Rails
+- NodeJS
+- Java
+- PHP
 - Python
+
+- Mesos
+- Hadoop
+- Jenkins
 - Postgres
 - Kafka
 - Storm
-- MongoDB
-- Zookeeper
 - Varnish
-- RabbitMQ
-- Apache
 - Unicorn
-
-# V1.1
