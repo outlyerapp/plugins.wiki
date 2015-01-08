@@ -20,6 +20,16 @@
 # V1.1
 
 - AWS (TBD)
+- Couchbase
+- Couchdb
+- Marathon
+- OpenTSDB
+- InfluxDB
+- Passenger
+- Postfix
+- Resque
+- Solr
+- Tomcat
 - Rails
 - NodeJS
 - Java
