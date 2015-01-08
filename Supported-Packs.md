@@ -20,13 +20,11 @@
 # V1.1
 
 - AWS (TBD)
-
 - Rails
 - NodeJS
 - Java
 - PHP
 - Python
-
 - Mesos
 - Hadoop
 - Jenkins
