@@ -3,7 +3,6 @@
 
 - Apache
 - Base
-- Bind
 - Cassandra
 - Docker
 - ElasticSearch
@@ -21,6 +20,7 @@
 
 - AWS (TBD)
 - ActiveMQ  (script talks to web console which isn't installed by default)
+- Bind
 - Couchbase
 - Couchdb
 - Marathon
