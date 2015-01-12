@@ -1,6 +1,6 @@
 # V1.0
 
-- ActiveMQ
+
 - Apache
 - Base
 - Bind
@@ -20,6 +20,7 @@
 # V1.1
 
 - AWS (TBD)
+- ActiveMQ  (script talks to web console which isn't installed by default)
 - Couchbase
 - Couchdb
 - Marathon
