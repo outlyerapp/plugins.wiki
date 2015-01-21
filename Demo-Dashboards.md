@@ -1,6 +1,6 @@
 * [Apache](https://public.dataloop.io/?dashboard=54bbdff0d85e33aa6e368ec5)
 * [ElasticSearch](https://public.dataloop.io/?dashboard=54bbded9d85e33aa6e368ec4)
-* [Kafka](https://public.dataloop.io/?dashboard=54bd7a3fe792580e4bb652ee)
+* [Kafka](https://public.dataloop.io/?dashboard=54bfbcc4d85e33aa6e368f14)
 * [Memcache](https://public.dataloop.io/?dashboard=54bbe176d85e33aa6e368ec8)
 * [Mongo](https://public.dataloop.io/?dashboard=54bbe2eae792580e4bb652a2)
 * [MySQL](https://public.dataloop.io/?dashboard=54bbd56bd85e33aa6e368ec3)
