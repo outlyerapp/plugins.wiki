@@ -12,3 +12,4 @@
 * [StatsD](https://public.dataloop.io/?dashboard=54bbe1d4e792580e4bb6529f)
 * [Tomcat](https://public.dataloop.io/?dashboard=54bd1de9e792580e4bb652cd)
 * [Varnish](https://public.dataloop.io/?dashboard=54bbec16e792580e4bb652a3)
+* [Windows Performance](https://public.dataloop.io/?dashboard=54cbfa4b030026106cf3636f)
