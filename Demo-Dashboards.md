@@ -1,3 +1,4 @@
+* [All Systems](https://public.dataloop.io/?dashboard=54833ca4b665ef5e09fbf42f)
 * [Apache](https://public.dataloop.io/?dashboard=54bbdff0d85e33aa6e368ec5)
 * [ElasticSearch](https://public.dataloop.io/?dashboard=54bbded9d85e33aa6e368ec4)
 * [Kafka](https://public.dataloop.io/?dashboard=54bfbcc4d85e33aa6e368f14)
