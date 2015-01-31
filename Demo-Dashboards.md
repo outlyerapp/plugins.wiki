@@ -3,6 +3,7 @@
 * [ElasticSearch](https://public.dataloop.io/?dashboard=54bbded9d85e33aa6e368ec4)
 * [Kafka](https://public.dataloop.io/?dashboard=54bfbcc4d85e33aa6e368f14)
 * [Memcache](https://public.dataloop.io/?dashboard=54bbe176d85e33aa6e368ec8)
+* [Microsoft SQL Server](https://public.dataloop.io/?dashboard=54cc2133030026106cf36372)
 * [Mongo](https://public.dataloop.io/?dashboard=54bbe2eae792580e4bb652a2)
 * [MySQL](https://public.dataloop.io/?dashboard=54bbd56bd85e33aa6e368ec3)
 * [New Relic](https://public.dataloop.io/?dashboard=54bd1bbcd85e33aa6e368ee9)
